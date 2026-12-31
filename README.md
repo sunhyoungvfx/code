@@ -4,7 +4,7 @@
 
 | 번호 | 제목 | 한 줄 설명 | 라이브 | 만든 도구 | 날짜 |
 | --- | --- | --- | --- | --- | --- |
-| cc01 | [낙화...](cc01-nakhwa/README.md) | 강둑에서 바라보는 여섯 줄의 낙화, 바람과 강물과 소리 | [열기](https://sunhyoungvfx.github.io/code/cc01-nakhwa/) | Claude | 2027-01-01 (KST) |
+| cc01 | [낙화](cc01-nakhwa/README.md) | 강둑에서 바라보는 여섯 줄의 낙화, 바람과 강물과 소리 | [열기](https://sunhyoungvfx.github.io/code/cc01-nakhwa/) | Claude | 2027-01-01 (KST) |
 
 ## 배포
 
