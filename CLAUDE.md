@@ -22,8 +22,12 @@ ccNN-<slug>/
 └── preview.jpg    # 선택, 세로 3:4 (예: 900×1200)
 ```
 
-- 첫 새 작품은 `cc02`로 시작합니다. 기존 아카이브에서 `cc01`은 「낙화 한 줄」입니다.
-- 「낙화 한 줄」은 기존 위치인 [sunhyoungvfx/claude](https://github.com/sunhyoungvfx/claude)에 그대로 둡니다([라이브](https://sunhyoungvfx.github.io/claude/nakhwa/)). 이 저장소로 옮기면 이미 공유한 링크가 깨집니다.
+- `cc01-nakhwa/`는 첫 크리에이티브 코딩 작품 「낙화 한 줄」을 위해 예약된 폴더입니다. 이 작품은 포트폴리오 사이트의 code 페이지에도 첫 번째로 올라갑니다. 그다음 새 작품은 `cc02-<slug>/`부터 시작합니다.
+- Claude가 낙화를 등록할 때는 아래 순서와 이 문서의 규칙을 따릅니다.
+  1. 사용자가 Claude로 만든 원본 [`sunhyoungvfx/claude`의 `nakhwa/`](https://github.com/sunhyoungvfx/claude/tree/main/nakhwa) 파일을 `cc01-nakhwa/`에 복사합니다. `index.html`과 작품에 필요한 모든 자산을 포함하고, 이 문서의 README 형식에 맞춰 `cc01-nakhwa/README.md`를 작성합니다(제목: 낙화 한 줄, 만든 도구: Claude, 날짜: 2026-12-31, 라이브 링크: https://sunhyoungvfx.github.io/code/cc01-nakhwa/). 기존 README의 출처와 `poster.jpg`도 보존하고, 원본 라이브 주소 https://sunhyoungvfx.github.io/claude/nakhwa/를 함께 적습니다. 다른 비교용 버전은 사용하지 않습니다.
+  2. 경로는 상대 경로로 맞추고, `cc01-nakhwa/index.html`에 favicon이 없으면 아래의 인라인 favicon을 추가합니다. 그 밖의 작품 코드는 바꾸지 않습니다. 선택 사항으로 세로 3:4 `preview.jpg`를 넣을 수 있습니다.
+  3. 루트 `index.html` 갤러리와 루트 `README.md` 작품 목록의 **첫 번째 항목**으로 추가하고, 등록 예정 안내와 빈 목록 안내를 지웁니다.
+  4. 기존 `sunhyoungvfx/claude`의 원본은 삭제하거나 이동하지 않습니다. 사용자가 그 원본을 수정하면 `cc01-nakhwa/`에도 반영합니다.
 - 작품은 빌드 없이 실행되는 `index.html` 한 파일로 만드는 것을 우선합니다. WebGL2 또는 버전을 고정한 CDN의 Three.js를 import map으로 불러와도 됩니다. 꼭 필요한 자산만 같은 폴더의 `assets/`에 두고 라이선스를 README에 적습니다.
 - GitHub Pages의 하위 경로에서 동작하도록 모든 경로는 상대 경로로 씁니다(`/assets/...` 같은 루트 절대 경로 금지).
 - 모든 `index.html`에 인라인 SVG 등 favicon을 넣어 `/favicon.ico` 404 오류를 막습니다. 예:
@@ -62,7 +66,7 @@ ccNN-<slug>/
 ## 배포
 
 - 라이브 주소: `https://sunhyoungvfx.github.io/code/ccNN-<slug>/`
-- GitHub Pages 초기 설정은 사용자가 한 번만 합니다: 저장소의 **Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save**.
+- GitHub Pages는 **main / (root)**에서 배포하도록 활성화되어 있습니다. 설정 위치는 저장소의 **Settings → Pages**입니다.
 - 루트 `index.html`은 간단한 정적 갤러리입니다. 작품을 추가하면 `<!-- works -->` 아래에 항목을 추가합니다. 미리보기가 없으면 `img` 요소를 생략합니다.
 - 첫 작품을 추가할 때 루트 `README.md`와 `index.html`의 빈 목록 안내를 지웁니다. 루트 `.nojekyll`은 유지합니다.
 

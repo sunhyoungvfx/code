@@ -5,15 +5,11 @@
 | 번호 | 제목 | 한 줄 설명 | 라이브 | 만든 도구 | 날짜 |
 | --- | --- | --- | --- | --- | --- |
 
-아직 이 저장소에 등록된 작품은 없습니다.
-
-## 이전 작품
-
-- [낙화 한 줄](https://sunhyoungvfx.github.io/claude/nakhwa/) — Claude
+첫 작품 `cc01-nakhwa/`는 낙화 한 줄([기존 버전 보기](https://sunhyoungvfx.github.io/claude/nakhwa/), Claude)로 등록할 예정입니다.
 
 ## 배포
 
-처음 한 번 **Settings → Pages → Deploy from a branch → main / (root)**로 GitHub Pages를 활성화하면 [갤러리](https://sunhyoungvfx.github.io/code/)와 각 작품이 공개됩니다.
+GitHub Pages에서 **main / (root)**를 배포하며, [갤러리](https://sunhyoungvfx.github.io/code/)와 각 작품을 볼 수 있습니다.
 
 [포트폴리오](https://sunhyoungvfx.github.io/) · [X @Luna_Ma_Ru](https://x.com/Luna_Ma_Ru)
 
